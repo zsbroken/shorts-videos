@@ -28,5 +28,15 @@
   "titel": "Die Telefonzelle ohne Kabel",
   "muster": "der Trauernde ist selbst der Tote",
   "endtyp": "Cliffhanger für Part 2"
+ },
+ {
+  "titel": "Einer von euch ist ein Mörder",
+  "muster": "das Urteil macht dich zum Täter",
+  "endtyp": "Loop zum Anfang"
+ },
+ {
+  "titel": "Das schlafende Dorf",
+  "muster": "die Krankheit war der Schutz",
+  "endtyp": "Verstörende Enthüllung"
  }
 ]
