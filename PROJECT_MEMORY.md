@@ -1,6 +1,6 @@
 # PROJECT_MEMORY
 
-Stand 26.12.2026.
+Stand 27.12.2026.
 
 ## Was ankam
 - Eine ganze Stadt in EINEM Haus: echter Ort plus Regel.
@@ -34,3 +34,13 @@ Vorsichtige Lehren, die Datenmenge ist klein:
 ## Grenzen
 - Andere kostenlose KI-Dienste (Gemini, Groq, OpenRouter) sind aus dieser Umgebung gesperrt. Kritik und Regie laufen deshalb über kleine Claude-Modelle.
 - Buffer: ein YouTube-Video pro Tag. Metricool: Gratis-Posts bis 1. Jänner aufgebraucht.
+
+## Geld (27.12.2026, Details in MONETIZATION_STRATEGY.md)
+- Ziel: 100 € im Monat, dann 500 €, 1.000 € und mehr, ohne Zusatzkosten.
+- TikTok 13.145 Follower, vermutlich aus der Fortnite-Zeit. YouTube 727 Abos.
+- TikTok Creator Rewards gibt es in Österreich nicht. YouTube verdoppelt die Einstiegsschwellen am 1.2.2027.
+- Erste Einnahmen: Partnerlinks plus kleine Aufträge. Später Werbung auf langen Videos.
+- Testformate: Finde den Fehler, Dein letzter Tag als ..., Verbotene Gegenstände. 15 Shorts, dann entscheiden.
+- ElevenLabs gratis ist nicht kommerziell nutzbar.
+- Offen: Freigabe für lange Querformat-Folgen.
+- Gemini ist inzwischen erreichbar, es fehlt aber ein Schlüssel. Groq und OpenRouter sind weiter gesperrt.
